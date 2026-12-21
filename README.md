@@ -13,6 +13,10 @@ The Windows executable is self-signed. Windows may show an untrusted publisher w
 
 Companion 0.3 checks for desktop updates on launch. When a newer build appears, use the update and restart button in the header or Settings. You can also check manually in Settings. Keep the executable in a writable folder. Companion verifies the GitHub asset checksum and saves the previous executable beside it in a backup folder. Earlier versions need a one-time manual upgrade.
 
+## Character preview
+
+Open **/dp → Home** for a 3D view of your equipped character. Select **Larger view**, drag to rotate, scroll to zoom or right-click to reset.
+
 ## Explore your history
 
 The dashboard reads completed encounters from local combat logs. Confirm the game folder in **Settings**. Use **Combat logs → Scan logs** to refresh the dashboard without importing into WoW. Check **Activity** for progress.
