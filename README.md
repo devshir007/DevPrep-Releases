@@ -35,6 +35,12 @@ Choose **Combat logs → Import to WoW** to process local combat logs only. Once
 
 The importer reads Forever v22 combat logs and rolls saved by DevPrep. It uses local NAG talent data when available to identify builds. Optional Forever Leveling BiS comparisons require the installed addon, a supported build and a gear snapshot. The companion runs those local ranking modules in a restricted Lua environment. Keep your WoW installation, local cache, backups and generated imports private.
 
+## Dungeon records and item search
+
+**Dungeons** shows elapsed time from the first boss pull through the last encounter. Fastest badges compare two or more runs on one character with matching difficulty and the same two or more bosses, all defeated. Ties share the badge.
+
+In WoW, use **/dp → Search item** to look up a name, ID or item link and browse uses. Naowh Forever Professions can supply extra crafting results. The **Enchants** tab shows turn-in materials for quest enchants.
+
 ## Guild directory
 
 In WoW, open **/dp → Guild** to find guildmates by profession and minimum skill. Select **Online only** to find someone available, then click a member to open a whisper. The directory uses WoW’s guild roster and works independently of Companion and the shared folder.
