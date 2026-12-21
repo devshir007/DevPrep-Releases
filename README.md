@@ -37,6 +37,10 @@ The importer reads Forever v22 combat logs and rolls saved by DevPrep. It uses l
 
 ## Dungeon records and item search
 
+**Settings** controls raid and dungeon combat logging separately. For individual hit and heal records, use **Combat logs → Import to WoW** in Companion and type `/reload`.
+
+**Search item** includes 23,972 English item names from the Forever client and EG Link by Efficient Games. **Unlocks** shows quest item icons, tooltips and progress.
+
 **Dungeons** shows elapsed time from the first boss pull through the last encounter. Fastest badges compare two or more runs on one character with matching difficulty and the same two or more bosses, all defeated. Ties share the badge.
 
 In WoW, use **/dp → Search item** to look up a name, ID or item link and browse uses. Naowh Forever Professions can supply extra crafting results. The **Enchants** tab shows turn-in materials for quest enchants.
@@ -44,6 +48,8 @@ In WoW, use **/dp → Search item** to look up a name, ID or item link and brows
 ## Guild directory
 
 In WoW, open **/dp → Guild** to find guildmates by profession and minimum skill. Select **Online only** to find someone available, then click a member to open a whisper. The directory uses WoW’s guild roster and works independently of Companion and the shared folder.
+
+To share recipes, open **Guild → Share crafts** and open each primary profession once. Click a profession marked **>** to browse the online member’s learned recipes. This uses in-game addon messages between updated DevPrep users. Sharing is optional per guild and requires no Companion.
 
 ## Guild sharing
 
