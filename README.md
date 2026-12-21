@@ -11,7 +11,7 @@ DevPrep shows raid readiness, consumables, enchant options, character records an
 
 The Windows executable is self-signed. Windows may show an untrusted publisher warning. If you have the old terminal version, download the desktop executable once.
 
-Companion 0.3 checks for desktop updates on launch. Use **Settings → Check for updates** and **Update and restart** when a newer desktop release appears. Keep the executable in a writable folder. Companion verifies the GitHub asset checksum and saves the previous executable beside it in a backup folder. Earlier versions need a one-time manual upgrade.
+Companion 0.3 checks for desktop updates on launch. When a newer build appears, use the update and restart button in the header or Settings. You can also check manually in Settings. Keep the executable in a writable folder. Companion verifies the GitHub asset checksum and saves the previous executable beside it in a backup folder. Earlier versions need a one-time manual upgrade.
 
 ## Explore your history
 
@@ -34,6 +34,10 @@ The detailed samples stay in the local cache. Missing combat logs limit the hist
 Choose **Combat logs → Import to WoW** to process local combat logs only. Once the companion finishes, use `/reload` in WoW. The initial import can take several minutes. The companion caches previously read files and completed BiS comparisons. Active encounters require a completed combat log entry.
 
 The importer reads Forever v22 combat logs and rolls saved by DevPrep. It uses local NAG talent data when available to identify builds. Optional Forever Leveling BiS comparisons require the installed addon, a supported build and a gear snapshot. The companion runs those local ranking modules in a restricted Lua environment. Keep your WoW installation, local cache, backups and generated imports private.
+
+## Guild directory
+
+In WoW, open **/dp → Guild** to find guildmates by profession and minimum skill. Select **Online only** to find someone available, then click a member to open a whisper. The directory uses WoW’s guild roster and works independently of Companion and the shared folder.
 
 ## Guild sharing
 
