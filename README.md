@@ -49,6 +49,8 @@ The importer reads Forever v22 combat logs and rolls saved by DevPrep. It uses l
 
 In WoW, use **/dp → Search item** to look up a name, ID or item link and browse uses. Naowh Forever Professions can supply extra crafting results. The **Enchants** tab shows turn-in materials for quest enchants.
 
+In **Search item**, hover a drop row to see its source. Portraits, locations and estimated rates appear when available. Classic estimates come from older loot tables and may differ in Forever.
+
 ## Guild directory
 
 In WoW, open **/dp → Guild** to find guildmates by profession and minimum skill. Select **Online only** to find someone available, then click a member to open a whisper. The directory uses WoW’s guild roster and works independently of Companion and the shared folder.
